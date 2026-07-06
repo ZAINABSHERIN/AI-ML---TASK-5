@@ -1,0 +1,4 @@
+Model,Test Accuracy,CV Mean Accuracy
+Decision Tree (Full),0.6721311475409836,
+Decision Tree (depth=5),0.6721311475409836,0.7390710382513661
+Random Forest,0.6885245901639344,0.7819672131147541
